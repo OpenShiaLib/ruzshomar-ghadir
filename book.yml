@@ -1,0 +1,28 @@
+---
+slug: ruzshomar-ghadir
+source_id: "Tarid"
+source_key: "tarid-fa-ruzshomar-ghadir"
+title:
+  original: "روزشمار غدیر"
+  en: "Chronicle of Ghadir"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (republished with permission of the collection owner)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "59601a83234544e12148aff42d4c9beb1e44ab482c655f6372aeac8605493e3b"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: published  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "canonical-json"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: false
