@@ -55,7 +55,7 @@ hero:
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">9- 伊历10年都尔希贾月3日：商队抵达乌斯凡</span></a></li>
     <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">10- 伊历10年都尔希贾月4日：驻留马尔·扎赫兰并前往萨里夫</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">11- 伊历10年都尔希贾月5日：进入麦加外围与安宁禁地</span></a></li>
-    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 伊历10年都尔希贾月6日：驻留麦加与信士长官（愿主赐安）会合</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 伊历10年都尔希贾月6日：驻留麦加与阿米尔·穆民宁（愿主赐安）会合</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- 伊历10年都尔希贾月7日：筹备朝觐仪式与盖迪尔使命</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- 伊历10年都尔希贾月8日：备水日与前往米纳</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- 伊历10年都尔希贾月9日：阿拉法日与驻留阿拉法特</span></a></li>

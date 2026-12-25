@@ -55,7 +55,7 @@ hero:
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">9- ヒジュラ暦10年ズールヒッジャ月3日：ウスファーンへの隊商の到着</span></a></li>
     <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">10- ヒジュラ暦10年ズールヒッジャ月4日：マッル・アッ＝ザフラーンでの停留とサリフへの出発</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">11- ヒジュラ暦10年ズールヒッジャ月5日：マッカ近郊と聖域への入域</span></a></li>
-    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- ヒジュラ暦10年ズールヒッジャ月6日：マッカ滞在と信徒たちの長の合流</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- ヒジュラ暦10年ズールヒッジャ月6日：マッカ滞在とアミール・アル＝ムゥミニーンの合流</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- ヒジュラ暦10年ズールヒッジャ月7日：ハッジの儀礼とガディールの使命の準備</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- ヒジュラ暦10年ズールヒッジャ月8日：タルウィヤの日とミナーへの出発</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- ヒジュラ暦10年ズールヒッジャ月9日：アラファの日とアラファートでの立ち尽くし</span></a></li>

@@ -55,7 +55,7 @@ hero:
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">9- 3 зуль-хиджа 10 г.х.: Прибытие каравана в Усфан</span></a></li>
     <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">10- 4 зуль-хиджа 10 г.х.: Остановка в Марр аз-Захране и путь к Сарифу</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">11- 5 зуль-хиджа 10 г.х.: Вступление в окрестности Мекки и Заповедную святыню</span></a></li>
-    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 6 зуль-хиджа 10 г.х.: Пребывание в Мекке и присоединение Повелителя правоверных (мир ему)</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 6 зуль-хиджа 10 г.х.: Пребывание в Мекке и присоединение Амира аль-Муминина (мир ему)</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- 7 зуль-хиджа 10 г.х.: Подготовка к обрядам хаджа и миссии Гадира</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- 8 зуль-хиджа 10 г.х.: День тарвия и выступление в Мину</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- 9 зуль-хиджа 10 г.х.: День Арафа и стояние на Арафате</span></a></li>

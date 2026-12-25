@@ -55,7 +55,7 @@ hero:
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">9- 3 de Dhu al-Hijjah, ano 10: Chegada da caravana a Usfan</span></a></li>
     <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">10- 4 de Dhu al-Hijjah, ano 10: Parada em Marr al-Zahran e partida para Sarif</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">11- 5 de Dhu al-Hijjah, ano 10: Entrada nos arredores de Meca e do Santuário Sagrado</span></a></li>
-    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 6 de Dhu al-Hijjah, ano 10: Estada em Meca e chegada do Príncipe dos Crentes (as)</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">12- 6 de Dhu al-Hijjah, ano 10: Estada em Meca e chegada de Amir al-Mu'minin (as)</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">13- 7 de Dhu al-Hijjah, ano 10: Preparação para os ritos do Hajj e a missão de Ghadir</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">14- 8 de Dhu al-Hijjah, ano 10: Dia de Tarwiyah e partida para Mina</span></a></li>
     <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">15- 9 de Dhu al-Hijjah, ano 10: Dia de Arafah e permanência em Arafat</span></a></li>
