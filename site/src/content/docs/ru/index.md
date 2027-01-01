@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Хронология Гадира"
-  tagline: "32 глав · 0 страниц печатного издания · 72 сносок"
+  tagline: "32 глав · 0 страниц печатного издания · 0 сносок"
   actions:
     - text: Скачать EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-ru.epub

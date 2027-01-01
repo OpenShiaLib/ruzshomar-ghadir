@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "روز شمارِ غدیر"
-  tagline: "32 فصل · 0 صفحاتِ چاپی · 72 پاورقی"
+  tagline: "32 فصل · 0 صفحاتِ چاپی · 0 پاورقی"
   actions:
     - text: ڈاؤن لوڈ EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-ur.epub

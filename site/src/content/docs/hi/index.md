@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "ग़दीर की दिन-शुमार"
-  tagline: "32 अध्याय · 0 मुद्रित पृष्ठ · 72 टिप्पणियाँ"
+  tagline: "32 अध्याय · 0 मुद्रित पृष्ठ · 0 टिप्पणियाँ"
   actions:
     - text: EPUB डाउनलोड करें
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-hi.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "يوميّات الغدير"
-  tagline: "32 فصلاً · 0 صفحة طباعية · 72 حاشية"
+  tagline: "32 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-ar.epub

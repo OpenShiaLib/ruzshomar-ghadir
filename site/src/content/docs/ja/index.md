@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "ガディールの日めくり"
-  tagline: "32 章 · 0 印刷ページ · 72 注"
+  tagline: "32 章 · 0 印刷ページ · 0 注"
   actions:
     - text: EPUBをダウンロード
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-ja.epub

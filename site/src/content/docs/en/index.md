@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "The Day-by-Day Chronicle of Ghadir"
-  tagline: "32 chapters · 0 print pages · 72 footnotes"
+  tagline: "32 chapters · 0 print pages · 0 footnotes"
   actions:
     - text: Download EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-en.epub

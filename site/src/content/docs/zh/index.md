@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "盖迪尔日历"
-  tagline: "32 章 · 0 印刷页 · 72 注释"
+  tagline: "32 章 · 0 印刷页 · 0 注释"
   actions:
     - text: 下载 EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-zh.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Chronologie de Ghadir"
-  tagline: "32 chapitres · 0 pages imprimées · 72 notes"
+  tagline: "32 chapitres · 0 pages imprimées · 0 notes"
   actions:
     - text: Télécharger EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-fr.epub

@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Cronología de Gadir"
-  tagline: "32 capítulos · 0 páginas impresas · 72 notas"
+  tagline: "32 capítulos · 0 páginas impresas · 0 notas"
   actions:
     - text: Descargar EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-es.epub

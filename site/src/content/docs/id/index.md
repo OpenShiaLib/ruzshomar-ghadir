@@ -6,7 +6,7 @@ prev: false
 next: false
 hero:
   title: "Hitung Mundur Ghadir"
-  tagline: "32 bab · 0 halaman cetak · 72 catatan"
+  tagline: "32 bab · 0 halaman cetak · 0 catatan"
   actions:
     - text: Unduh EPUB
       link: https://github.com/OpenShiaLib/ruzshomar-ghadir/releases/latest/download/ruzshomar-ghadir-id.epub
